@@ -1,0 +1,20 @@
+{
+  "name": "py_tlsh",
+  "package": "py-tlsh",
+  "version": "1.0.0",
+  "title": "مكتبة py_tlsh — مكتبة tlsh للغة APL للغة APL",
+  "description": "مكتبة tlsh للغة APL. كلمات عربية للغة APL تلف حزمة tlsh.",
+  "entry": "py_tlsh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-tlsh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_tlsh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_tlsh"
+}
